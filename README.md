@@ -30,7 +30,7 @@
 
 <br><p align="center">  <img width="581" height="59" alt="image" src="https://github.com/user-attachments/assets/19d71598-d4d2-4c3c-98fc-46ed53ce2fee" />
 
-<img width="386" height="136" alt="image" src="https://github.com/user-attachments/assets/35fee977-3ec9-4cea-9b3d-97759b995658" />
+<br><p align="center"><img width="386" height="136" alt="image" src="https://github.com/user-attachments/assets/35fee977-3ec9-4cea-9b3d-97759b995658" />
 
 
 <br><p align="center"> <img width="560" height="55" alt="image" src="https://github.com/user-attachments/assets/5d9898a9-4770-4d94-a1cc-ed7ebceacb9c" /> (there was already a looey grrrr)
