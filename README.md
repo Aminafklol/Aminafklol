@@ -1,8 +1,8 @@
 
 <br><p align="center"> ![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FAminafklol&label=pups&labelColor=%23ffb6c1&countColor=%23dce775&style=flat&labelStyle=upper)
 
-
-  ![image alt](https://github.com/Aminafklol/Aminafklol/blob/936971f6deec7a975c2859704869903ac68a0e56/image-Photoroom%20(2).png)
+<br><p align="center">
+  ![image alt](https://github.com/Aminafklol/Aminafklol/blob/e70943749e66de7593ff3acefdd57662213e8f04/image-Photoroom_2_1_optimized.png)
 
   <br><p align="center"> ${{\color{#FFB3B6} Amina}}$ ${{\color{#EEF375}/}}$ ${{\color{#ffdb4f} Looey}}$
   <br><p align="center">
