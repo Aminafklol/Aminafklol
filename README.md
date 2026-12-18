@@ -3,3 +3,8 @@
 
 
 my color text isnt working bruhhhhhhh
+
+
+$\color{pink}{\text{Your text here}}$
+
+HELP ME </33
