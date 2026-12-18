@@ -4,7 +4,7 @@
 <br><p align="center">
   ![image alt](https://github.com/Aminafklol/Aminafklol/blob/e70943749e66de7593ff3acefdd57662213e8f04/image-Photoroom_2_1_optimized.png)
 
-  <br><p align="center"> ${{\color{#FFB3B6} Amina}}$ ${{\color{#EEF375}/}}$ ${{\color{#ffdb4f} Looey}}$
+  <br><p align="center"> ${{\color{#f4b2bc} Amina}}$ ${{\color{#EEF375}/}}$ ${{\color{#ffdb4f} Looey}}$
   <br><p align="center">
 <img width="20" height="20" alt="3fba40dd" src="https://github.com/user-attachments/assets/b365ba1a-0d1c-4066-8313-5904b66b3efe" />
 [Strawpage](https://aminaiscool.straw.page)
@@ -19,7 +19,7 @@
 </details>
 <details>
 <summary>  &nbsp;&nbsp; <img width="20" height="20" alt="a502cebc" src="https://github.com/user-attachments/assets/637edfb2-aab6-4b49-9c02-78267239d421" />
-&nbsp;&nbsp; Nominations </summary><br>
+&nbsp;&nbsp;  ${\color{#f4b2bc} Nominations}$ </summary><br>
 
 <img width="581" height="59" alt="Screenshot 2026-11-16 095130" src="https://github.com/user-attachments/assets/98c686a9-5093-487d-8a75-7c70bf9bd763" />
 <img width="380" height="57" alt="Screenshot 2026-10-05 124630" src="https://github.com/user-attachments/assets/7f3a387d-3c66-4d8a-a943-ce4d5cbcea9a" />
