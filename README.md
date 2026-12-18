@@ -83,6 +83,6 @@ $\text{\small\it\color{#f4b2bc}House of puso fans}$
 
 $\text{\small\it\color{#f4b2bc}Forsaken fans}$
 
-$\text{\small\it\color{#f4b2bc}kinda specific, but people who get offended when someone says "cracker" or white people when jokes}$
+$\text{\small\it\color{#f4b2bc}Most dandys world fans}$
    
   </details>
