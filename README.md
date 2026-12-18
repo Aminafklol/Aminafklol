@@ -10,5 +10,5 @@
 [Strawpage](https://aminaiscool.straw.page)
 <img width="20" height="20" alt="4f6b80f3" src="https://github.com/user-attachments/assets/11e8ca3e-9c7e-4581-b8ea-7cd35e3d2a10" />
 [ATA](https://aminafklol.atabook.org) 
+   <br><p align="center"> ![image alt](a8b9ca56.gif)
 
-  ![image alt]()
