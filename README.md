@@ -7,3 +7,5 @@
 <p  align="center"> $\color{Pink}{\text{Amina}}$ 
 
   <br><p align="center">[Strawpage](https://aminafklol.straw.page)
+
+   ![image alt]( https://github.com/Aminafklol/Aminafklol/blob/61696e71b38a353bf5803703a272ae095d092dde/a8b9ca56.gif)
