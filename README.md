@@ -4,13 +4,15 @@
 <br><p align="center">
   ![image alt](https://github.com/Aminafklol/Aminafklol/blob/e70943749e66de7593ff3acefdd57662213e8f04/image-Photoroom_2_1_optimized.png)
 
-  <br><p align="center"> $\text{\small\it\color{#f4b2bc}Amina}$ ${{\color{#f4f4f3}/}}$ $\text{\small\it\color{#f4f4f3}Looey}$
+  <br><p align="center"> $\text{\small\it\color{#f4b2bc}Amina}$ ${{\color{#f4f4f3}/}}$ $\text{\small\it\color{#ffdb4f}Looey}$
   <br><p align="center">
 <img width="20" height="20" alt="3fba40dd" src="https://github.com/user-attachments/assets/b365ba1a-0d1c-4066-8313-5904b66b3efe" />
 [Strawpage](https://aminaiscool.straw.page)
 <img width="20" height="20" alt="4f6b80f3" src="https://github.com/user-attachments/assets/11e8ca3e-9c7e-4581-b8ea-7cd35e3d2a10" />
 [ATA](https://aminafklol.atabook.org) 
-
+<img width="15" height="15" alt="8198b6b6" src="https://github.com/user-attachments/assets/1559dcde-8f1b-4c92-a73b-835fd6860741" />
+[Tiktok](https://www.tiktok.com/@aminafklol?is_from_webapp=1&sender_device=pc
+) 
 
 
 </details>
